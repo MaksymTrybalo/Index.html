@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Formularz</title>
+</head>
+<body>
+    <h1>Formularz</h1>
+    <form action="#" method="post">
+    <!-- Pola tekstowe -->
+    <label for ="immie">Imię:</label><br>
+    <input type ="text" id="imie" name="imie"><br><br>
+    <label for ="nazwisko">Nazwisko:</label><br>
+    <input type ="text" id="nazwisko" name="nazwisko"><br><br>
+    <label for ="data_urodzenia">Data urodzenia:</label><br>
+    <input type ="date" id="data_urodzenia" name="data_urodzenia"><br><br>
+    <label for ="nr_tel">Nr telefonu:</label><br>
+    <input type ="tel" id="nr_tel" name="nr_tel"><br><br>
+    <label for ="mail">E-mail:</label><br>                         
+    <input type ="email" id="mail" name="mail"><br><br>
+    <!-- Lista rozwijana -->   
+    <label for="miejsce">Wybierz miejsce:</label><br>
+    <select id="miejsce" name="miejsce">
+        <option value="">-- Wybierz --</option>
+        <option value="lazienki">Łazienki Królewskie</option>
+        <option value="palac">Pałac Kultury</option>
+        <option value="stadion">Stadion Narodowy</option>
+        <option value="muzeum">Muzeum W.P.</option>
+    </select><br><br>
+    <!-- Radio (Płeć) -->   
+    <label>Płeć:</label><br>
+    <input type="radio" id="m" name="plec" value="M" checked>
+    <label for="m">M</label><br>
+    <input type="radio" id="k" name="plec" value="K">
+    <label for="k">K</label><br>    
+    <input type="radio" id="nw" name="plec" value="NW">
+    <label for="nw">NW</label><br><br>
+    <!-- Checkboxy (Jedzenie) -->
+    <label>Jedzenie:</label><br>
+    <input type="checkbox" id="pizza" name="jedzenie" value="Pizza" checked>
+    <label for="pizza">Pizza</label><br>
+<input type="checkbox" id="mc" name="jedzenie" value="McDonald's">
+    <label for="mc">McDonald's</label><br>
+    <input type="checkbox" id="kfc" name="jedzenie" value="KFC">
+    <label for="kfc">KFC</label><br>
+    <input type="checkbox" id="chinskie" name="jedzenie" value="Chińskie">
+    <label for="chinskie">Chińul</label><br><br>
+    <input type="submit" value="Wyślij">
+    <input type="reset" value="Reset">
+    </form>
+
+</body>
+</html>
